@@ -1,0 +1,13 @@
+{
+  "name": "interlink-logistics",
+  "version": "2.0.0",
+  "title": "Interlink Logistics / 联运物流",
+  "author": "Local",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base >= 2.1.0",
+    "? space-age",
+    "? RoboportRangeMultiplier"
+  ],
+  "description": "Connect factory districts with dual warehouses, robotic hubs, underground belts, long-distance pipes and cargo flights. / 用双仓物流中心、机器人平台、长距地下带、管道和货运飞机连接各片工厂。"
+}
