@@ -1,1 +1,0 @@
--- The standalone exchange recipe was retired in 1.0.53.
